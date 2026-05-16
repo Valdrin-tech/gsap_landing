@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #EEEAE7;
+}
+
+
+.navbar-header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.navbar {
+    width: 100%;
+    max-width: 1300px;
+    height: 80px;
+    padding: 0 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 24px;
+
+    box-shadow:
+            0 10px 40px rgba(0, 0, 0, 0.4),
+            inset 0 1px 1px rgba(255, 255, 255, 0.08);
+
+    animation: navbarFade 1s ease;
+}
+
+@keyframes navbarFade {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.logo:hover {
+    transform: rotate(12deg) scale(1.1);
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    list-style: none;
+}
+
+.nav-link {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 20px;
+
+    text-decoration: none;
+    color: #1C1B1B;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    border-radius: 14px;
+
+    transition:
+            color 0.35s ease,
+            transform 0.35s ease;
+
+    overflow: hidden;
+}
+
+
+
+
